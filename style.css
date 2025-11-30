@@ -1,0 +1,136 @@
+/* Import a Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background-color: #081b29; /* Dark blue background */
+    color: #ededed; /* Light text color */
+}
+
+.hero-section {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 100px 10%;
+    min-height: 100vh;
+}
+
+.hero-content {
+    max-width: 600px;
+}
+
+.hero-content h3 {
+    font-size: 32px;
+    font-weight: 700;
+}
+
+.hero-content h1 {
+    font-size: 56px;
+    font-weight: 700;
+    margin: -3px 0;
+    color: #00abf0; /* Accent color */
+}
+
+.hero-content p {
+    font-size: 16px;
+    margin: 20px 0 40px;
+}
+
+.social-links a {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    width: 40px;
+    height: 40px;
+    background: transparent;
+    border: 2px solid #00abf0;
+    border-radius: 50%;
+    font-size: 20px;
+    color: #00abf0;
+    text-decoration: none;
+    margin-right: 10px;
+    transition: .5s;
+}
+
+.social-links a:hover {
+    background: #00abf0;
+    color: #081b29;
+    box-shadow: 0 0 20px #00abf0;
+}
+
+.hero-buttons {
+    margin-top: 30px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 12px 28px;
+    border-radius: 40px;
+    font-size: 16px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    text-decoration: none;
+    transition: .5s;
+}
+
+.btn-primary {
+    background: #00abf0;
+    color: #081b29;
+    border: 2px solid transparent;
+    box-shadow: 0 0 10px #00abf0;
+}
+
+.btn-primary:hover {
+    background: transparent;
+    color: #00abf0;
+    border-color: #00abf0;
+}
+
+.btn-secondary {
+    background: transparent;
+    color: #00abf0;
+    border: 2px solid #00abf0;
+    margin-left: 15px;
+}
+
+.btn-secondary:hover {
+    background: #00abf0;
+    color: #081b29;
+}
+
+.hero-image img {
+    width: 450px;
+    /* Animation for a floating effect */
+    animation: floatImage 4s ease-in-out infinite;
+}
+
+/* Keyframes for the floating image animation */
+@keyframes floatImage {
+    0% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-24px);
+    }
+    100% {
+        transform: translateY(0);
+    }
+}
+
+/* Blinking cursor for the typing effect */
+.typing-text::after {
+    content: '|';
+    animation: blink 0.7s infinite;
+}
+
+@keyframes blink {
+    50% {
+        opacity: 0;
+    }
+}
